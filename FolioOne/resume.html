@@ -19,6 +19,18 @@
 
   <!-- Main CSS -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <script>
+    try {
+      const storageKey = 'folioone-loading-seen';
+      if (sessionStorage.getItem(storageKey)) {
+        document.documentElement.classList.add('loader-seen');
+      } else {
+        sessionStorage.setItem(storageKey, 'true');
+      }
+    } catch {
+      document.documentElement.classList.add('loader-seen');
+    }
+  </script>
 </head>
 
 <body class="resume-page">
@@ -26,22 +38,20 @@
 <header id="header" class="header d-flex align-items-center sticky-top">
   <div class="container d-flex align-items-center justify-content-between">
 
+    <a href="index.html" class="logo d-flex align-items-center" aria-label="Sara home">
+      <span class="logo-mark" aria-hidden="true">S</span>
+      <span class="logo-name">Sara</span>
+    </a>
+
     <nav id="navmenu" class="navmenu">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="resume.html" class="active">Resume</a></li>
         <li><a href="portfolio.html">Portfolio</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
       <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
     </nav>
-
-    <!-- Social links kept -->
-    <div class="header-social-links">
-      <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
-      <a href="#" class="github"><i class="bi bi-github"></i></a>
-    </div>
 
   </div>
 </header>
@@ -157,13 +167,20 @@
 
 <footer id="footer" class="footer">
   <div class="container text-center">
-    <p>© <strong>Sara Redwan</strong> — All Rights Reserved</p>
+    <p class="copyright">© <strong>Sara Redwan</strong></p>
     <div class="social-links">
-      <a href="#"><i class="bi bi-linkedin"></i></a>
-      <a href="#"><i class="bi bi-github"></i></a>
+      <a href="https://github.com/SarahRedwan" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/in/sara-redwan-816559327" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://t.me/sarah_tech1" target="_blank" rel="noopener noreferrer" aria-label="Telegram channel" title="Telegram"><i class="bi bi-telegram"></i></a>
+      <a href="mailto:sarahred223@gmail.com" aria-label="Email Sara" title="Email"><i class="bi bi-envelope-fill"></i></a>
     </div>
   </div>
 </footer>
+
+<div id="preloader" role="status" aria-label="Loading page">
+  <span class="loader-mark" aria-hidden="true">S</span>
+  <span class="loader-track" aria-hidden="true"><span></span></span>
+</div>
 
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 <script src="assets/vendor/aos/aos.js"></script>

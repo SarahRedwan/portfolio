@@ -28,6 +28,18 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <script>
+    try {
+      const storageKey = 'folioone-loading-seen';
+      if (sessionStorage.getItem(storageKey)) {
+        document.documentElement.classList.add('loader-seen');
+      } else {
+        sessionStorage.setItem(storageKey, 'true');
+      }
+    } catch {
+      document.documentElement.classList.add('loader-seen');
+    }
+  </script>
 </head>
 
 <body class="contact-page">
@@ -36,11 +48,15 @@
   <header id="header" class="header d-flex align-items-center light-background sticky-top">
     <div class="container position-relative d-flex align-items-center justify-content-between">
 
+      <a href="index.html" class="logo d-flex align-items-center" aria-label="Sara home">
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <span class="logo-name">Sara</span>
+      </a>
+
       <nav id="navmenu" class="navmenu">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="resume.html">Resume</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
           <li><a href="contact.html" class="active">Contact</a></li>
@@ -48,121 +64,43 @@
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
-      <div class="header-social-links">
-        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
-      </div>
-
     </div>
   </header>
 
   <main class="main">
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
+    <section id="contact" class="contact contact-showcase section">
+      <div class="container contact-content" data-aos="fade-up">
+        <p class="contact-eyebrow">OPEN TO GOOD IDEAS AND COLLABORATIONS</p>
+        <h1>Let's make something<br>people <span>notice.</span></h1>
 
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact Me</h2>
-        <p>If you want to collaborate, discuss a project, or just say hello, feel free to reach out!</p>
-      </div>
+        <a class="contact-email" href="mailto:sarahred223@gmail.com">sarahred223@gmail.com</a>
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row g-4 g-lg-5">
+        <nav class="contact-socials" aria-label="Social media">
+          <a href="https://github.com/SarahRedwan" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-github" aria-hidden="true"></i><span>GitHub</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/sara-redwan-816559327" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-linkedin" aria-hidden="true"></i><span>LinkedIn</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+          <a href="https://t.me/sarah_tech1" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-telegram" aria-hidden="true"></i><span>Telegram</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </nav>
 
-          <!-- Contact Info -->
-          <div class="col-lg-5">
-            <div class="info-box" data-aos="fade-up" data-aos-delay="200">
-              <h3>Contact Info</h3>
-              <p>I’m available for web, mobile, and UI/UX projects. Connect with me via email, phone, or visit my location.</p>
-
-              <div class="info-item" data-aos="fade-up" data-aos-delay="300">
-                <div class="icon-box">
-                  <i class="bi bi-geo-alt"></i>
-                </div>
-                <div class="content">
-                  <h4>Location</h4>
-                  <p>Addis Ababa, Ethiopia</p>
-                </div>
-              </div>
-
-              <div class="info-item" data-aos="fade-up" data-aos-delay="400">
-                <div class="icon-box">
-                  <i class="bi bi-telephone"></i>
-                </div>
-                <div class="content">
-                  <h4>Phone</h4>
-                  <p>+251 954 923 270</p>
-                  <p>+251 987 664 385</p>
-                </div>
-              </div>
-
-              <div class="info-item" data-aos="fade-up" data-aos-delay="500">
-                <div class="icon-box">
-                  <i class="bi bi-envelope"></i>
-                </div>
-                <div class="content">
-                  <h4>Email</h4>
-                  <p>sara.redwan@example.com</p>
-                  <p>contact@sararedwan.com</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Contact Form -->
-          <div class="col-lg-7">
-            <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
-              <h3>Send Me a Message</h3>
-              <p>Fill out the form below and I’ll get back to you as soon as possible.</p>
-
-              <form action="forms/contact.php" method="post" class="php-email-form">
-                <div class="row gy-4">
-                  <div class="col-md-6">
-                    <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-                  </div>
-                  <div class="col-md-6">
-                    <input type="email" name="email" class="form-control" placeholder="Your Email" required>
-                  </div>
-                  <div class="col-12">
-                    <input type="text" name="subject" class="form-control" placeholder="Subject" required>
-                  </div>
-                  <div class="col-12">
-                    <textarea name="message" rows="6" class="form-control" placeholder="Message" required></textarea>
-                  </div>
-                  <div class="col-12 text-center">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">Your message has been sent. Thank you!</div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                  </div>
-                </div>
-              </form>
-
-            </div>
-          </div>
-
+        <div class="contact-details">
+          <span class="contact-location"><i class="bi bi-geo-alt" aria-hidden="true"></i>Addis Ababa, Ethiopia</span>
         </div>
       </div>
-
-    </section><!-- End Contact Section -->
+    </section>
 
   </main>
 
-  <!-- Footer -->
   <footer id="footer" class="footer">
     <div class="container">
       <div class="copyright text-center">
-        <p>© <strong class="px-1 sitename">Sara Redwan</strong> All Rights Reserved</p>
+        <p>© <strong class="px-1 sitename">Sara Redwan</strong></p>
       </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href="#"><i class="bi bi-twitter-x"></i></a>
-        <a href="#"><i class="bi bi-facebook"></i></a>
-        <a href="#"><i class="bi bi-instagram"></i></a>
-        <a href="#"><i class="bi bi-linkedin"></i></a>
-      </div>
-      
     </div>
   </footer>
 
@@ -170,9 +108,14 @@
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
       class="bi bi-arrow-up-short"></i></a>
 
+  <div id="preloader" role="status" aria-label="Loading page">
+    <span class="loader-mark" aria-hidden="true">S</span>
+    <span class="loader-track" aria-hidden="true"><span></span></span>
+  </div>
+
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>

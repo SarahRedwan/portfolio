@@ -66,7 +66,7 @@
   const preloader = document.querySelector('#preloader');
   if (preloader) {
     window.addEventListener('load', () => {
-      preloader.remove();
+      window.setTimeout(() => preloader.remove(), 1800);
     });
   }
 
@@ -114,8 +114,8 @@
     new Typed('.typed', {
       strings: typed_strings,
       loop: true,
-      typeSpeed: 100,
-      backSpeed: 50,
+      typeSpeed: 120,
+      backSpeed: 60,
       backDelay: 2000
     });
   }

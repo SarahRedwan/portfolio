@@ -28,6 +28,18 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <script>
+    try {
+      const storageKey = 'folioone-loading-seen';
+      if (sessionStorage.getItem(storageKey)) {
+        document.documentElement.classList.add('loader-seen');
+      } else {
+        sessionStorage.setItem(storageKey, 'true');
+      }
+    } catch {
+      document.documentElement.classList.add('loader-seen');
+    }
+  </script>
 </head>
 
 <body class="about-page">
@@ -36,11 +48,15 @@
   <header id="header" class="header d-flex align-items-center light-background sticky-top">
     <div class="container position-relative d-flex align-items-center justify-content-between">
 
+      <a href="index.html" class="logo d-flex align-items-center" aria-label="Sara home">
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <span class="logo-name">Sara</span>
+      </a>
+
       <nav id="navmenu" class="navmenu">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html" class="active">About</a></li>
-          <li><a href="resume.html">Resume</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -48,14 +64,6 @@
     
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
-
-      <!-- Social Links (UNCHANGED) -->
-      <div class="header-social-links">
-        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
-      </div>
 
     </div>
   </header>
@@ -84,7 +92,7 @@
             <div class="intro-content">
               <span class="eyebrow">Hello there</span>
               <h2 class="headline">
-                Hi, I'm Sara — a curious tech learner building meaningful digital experiences
+                Curious tech learner building meaningful digital experiences
               </h2>
 
               <p class="lead">
@@ -105,8 +113,8 @@
                 <a href="portfolio.html" class="btn-ghost">
                   View My Work <i class="bi bi-arrow-up-right"></i>
                 </a>
-                <a href="#" class="link-underline">
-                  Download Resume <i class="bi bi-download"></i>
+                <a href="https://drive.google.com/file/d/1TGlMp4jVFDm4tm5x4Nn76YS6hAW5urK-/view?usp=sharing" class="link-underline" target="_blank" rel="noopener noreferrer">
+                  View Resume <i class="bi bi-arrow-up-right"></i>
                 </a>
               </div>
             </div>
@@ -127,21 +135,13 @@
 
             <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="120">
               <div class="skill-item">
-                <i class="bi bi-layout-text-window"></i>
-                <h3>UI/UX Design</h3>
-                <p>Designing clean, user-friendly interfaces with usability in mind.</p>
-              </div>
-            </div>
-
-            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="180">
-              <div class="skill-item">
                 <i class="bi bi-code-slash"></i>
                 <h3>Web Development</h3>
                 <p>Building responsive websites using modern web technologies.</p>
               </div>
             </div>
 
-            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="180">
               <div class="skill-item">
                 <i class="bi bi-phone"></i>
                 <h3>Flutter</h3>
@@ -149,11 +149,19 @@
               </div>
             </div>
 
-            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="240">
               <div class="skill-item">
                 <i class="bi bi-lightbulb"></i>
                 <h3>Problem Solving</h3>
                 <p>Breaking down problems and finding practical technical solutions.</p>
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+              <div class="skill-item">
+                <i class="bi bi-stack"></i>
+                <h3>Full Stack Development</h3>
+                <p>Building complete web applications across front-end, back-end, and database layers.</p>
               </div>
             </div>
 
@@ -198,6 +206,15 @@
                 <time>2025</time>
                 <h4>Expanding Technical Skills</h4>
                 <p>Continuing to build projects and explore secure and scalable systems.</p>
+              </article>
+            </div>
+
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="360">
+              <article class="timeline-item">
+                <span class="dot"></span>
+                <time>2026</time>
+                <h4>GDG Hackathon</h4>
+                <p>Participated in the GDG Hackathon.</p>
               </article>
             </div>
 
@@ -271,6 +288,46 @@
             </div>
           </div>
 
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="500">
+            <div class="skill-box">
+              <h3>Node.js</h3>
+              <span class="text-end d-block">60%</span>
+              <div class="progress">
+                <div class="progress-bar" aria-valuenow="60"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
+            <div class="skill-box">
+              <h3>PHP</h3>
+              <span class="text-end d-block">70%</span>
+              <div class="progress">
+                <div class="progress-bar" aria-valuenow="70"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="700">
+            <div class="skill-box">
+              <h3>Python</h3>
+              <span class="text-end d-block">80%</span>
+              <div class="progress">
+                <div class="progress-bar" aria-valuenow="80"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="800">
+            <div class="skill-box">
+              <h3>React</h3>
+              <span class="text-end d-block">70%</span>
+              <div class="progress">
+                <div class="progress-bar" aria-valuenow="70"></div>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
 
@@ -284,18 +341,14 @@
     <div class="container">
 
       <div class="copyright text-center">
-        <p>
-          © <span>Copyright</span>
-          <strong class="px-1 sitename">Sara Redwan</strong>
-          <span>All Rights Reserved</span>
-        </p>
+        <p>© <strong class="px-1 sitename">Sara Redwan</strong></p>
       </div>
 
       <div class="social-links d-flex justify-content-center">
-        <a href=""><i class="bi bi-twitter-x"></i></a>
-        <a href=""><i class="bi bi-facebook"></i></a>
-        <a href=""><i class="bi bi-instagram"></i></a>
-        <a href=""><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/SarahRedwan" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/sara-redwan-816559327" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://t.me/sarah_tech1" target="_blank" rel="noopener noreferrer" aria-label="Telegram channel" title="Telegram"><i class="bi bi-telegram"></i></a>
+        <a href="mailto:sarahred223@gmail.com" aria-label="Email Sara" title="Email"><i class="bi bi-envelope-fill"></i></a>
       </div>
 
     </div>
@@ -308,7 +361,10 @@
   </a>
 
   <!-- Preloader -->
-  <div id="preloader"></div>
+  <div id="preloader" role="status" aria-label="Loading page">
+    <span class="loader-mark" aria-hidden="true">S</span>
+    <span class="loader-track" aria-hidden="true"><span></span></span>
+  </div>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>

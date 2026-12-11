@@ -27,6 +27,18 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <script>
+    try {
+      const storageKey = 'folioone-loading-seen';
+      if (sessionStorage.getItem(storageKey)) {
+        document.documentElement.classList.add('loader-seen');
+      } else {
+        sessionStorage.setItem(storageKey, 'true');
+      }
+    } catch {
+      document.documentElement.classList.add('loader-seen');
+    }
+  </script>
 </head>
 
 <body class="portfolio-page">
@@ -35,24 +47,21 @@
   <header id="header" class="header d-flex align-items-center light-background sticky-top">
     <div class="container position-relative d-flex align-items-center justify-content-between">
 
+      <a href="index.html" class="logo d-flex align-items-center" aria-label="Sara home">
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <span class="logo-name">Sara</span>
+      </a>
+
       <nav id="navmenu" class="navmenu">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="resume.html">Resume</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="portfolio.html" class="active">Portfolio</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
-
-      <div class="header-social-links">
-        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
-      </div>
 
     </div>
   </header>
@@ -71,48 +80,44 @@
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
         <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="200">
-            <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-web">Web</li>
-            <li data-filter=".filter-flutter">Flutter</li>
-            <li data-filter=".filter-ux">UI/UX</li>
-            <li data-filter=".filter-cpp">C++</li>
-          </ul>
-
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
 
             <!-- Portfolio Items -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
               <div class="portfolio-card">
                 <div class="portfolio-img">
-                  <img src="assets/img/portfolio/port 1.jpg" alt="Music Player Website" class="img-fluid">
+                  <img src="assets/img/portfolio/Coffee.png" alt="Rixis Coffee Ethiopian coffee exporters website" class="img-fluid">
                   <div class="portfolio-overlay">
-                    <a href="assets/img/portfolio/port 1.jpg" class="glightbox portfolio-lightbox"><i class="bi bi-plus"></i></a>
-                    <a href="#" class="portfolio-details-link"><i class="bi bi-link"></i></a>
+                    <a href="https://github.com/SarahRedwan/ethiopian-coffee-company-website" class="portfolio-details-link" target="_blank" rel="noopener noreferrer" aria-label="View Ethiopian Coffee Company project on GitHub"><i class="bi bi-link"></i></a>
                   </div>
                 </div>
                 <div class="portfolio-info">
-                  <h4>Zahara Furniture Website</h4>
-                  <p>Web Development</p>
+                  <h4>Ethiopian Coffee Company</h4>
+                  <p>A website showcasing Ethiopian coffee, its origins, and export offerings.</p>
                   <div class="portfolio-tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JS</span>
+                    <span>TypeScript</span>
+                    <span>Next.js</span>
+                    <span>React</span>
                   </div>
                 </div>
               </div>
             </div>
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
               <div class="portfolio-card">
-                <img src="assets/img/portfolio/smartpharma.png" class="img-fluid" alt="Smart Pharma">
-                <div class="portfolio-overlay">
-                    <a href="assets/img/portfolio/smartpharma.png" class="glightbox portfolio-lightbox"><i class="bi bi-plus"></i></a>
-                    <a href="#" class="portfolio-details-link"><i class="bi bi-link"></i></a>
+                <div class="portfolio-img">
+                  <img src="assets/img/portfolio/Niha.png" class="img-fluid" alt="Niha Beauty Institute website">
+                  <div class="portfolio-overlay">
+                    <a href="https://github.com/SarahRedwan/Niha_demo" class="portfolio-details-link" target="_blank" rel="noopener noreferrer" aria-label="View Niha Beauty Institute project on GitHub"><i class="bi bi-link"></i></a>
                   </div>
+                </div>
                 <div class="portfolio-info">
-                  <h4>Smart Pharma</h4>
-                  <p>Web Pharmacy System</p>
-                  <span>HTML / CSS / JavaScript</span>
+                  <h4>Niha Beauty Institute</h4>
+                  <p>Website for a beauty institute offering services and academy programs.</p>
+                  <div class="portfolio-tags">
+                    <span>TypeScript</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -120,58 +125,18 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-flutter">
               <div class="portfolio-card">
                 <div class="portfolio-img">
-                  <img src="assets/img/portfolio/flutter.png" alt="Flutter Tasks App" class="img-fluid">
+                  <img src="assets/img/portfolio/FIXIT.png" alt="FixIT mobile app logo" class="img-fluid portfolio-logo">
                   <div class="portfolio-overlay">
-                    <a href="assets/img/portfolio/flutter.png" class="glightbox portfolio-lightbox"><i class="bi bi-plus"></i></a>
-                    <a href="#" class="portfolio-details-link"><i class="bi bi-link"></i></a>
+                    <a href="https://github.com/SarahRedwan/FixIT" class="portfolio-details-link" target="_blank" rel="noopener noreferrer" aria-label="View FixIT project on GitHub"><i class="bi bi-link"></i></a>
                   </div>
                 </div>
                 <div class="portfolio-info">
-                  <h4>Flutter Tasks App</h4>
-                  <p>Mobile Development</p>
+                  <h4>FixIT Mobile App</h4>
+                  <p>Mobile application for repair and maintenance services.</p>
                   <div class="portfolio-tags">
                     <span>Flutter</span>
                     <span>Dart</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ux">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/bdudystudy.png" alt="Figma UI/UX Design" class="img-fluid">
-                  <div class="portfolio-overlay">
-                    <a href="assets/img/portfolio/bdudystudy.png" class="glightbox portfolio-lightbox"><i class="bi bi-plus"></i></a>
-                    <a href="#" class="portfolio-details-link"><i class="bi bi-link"></i></a>
-                  </div>
-                </div>
-                <div class="portfolio-info">
-                  <h4>UI/UX Design</h4>
-                  <p>Design & Prototyping</p>
-                  <div class="portfolio-tags">
-                    <span>Figma</span>
-                    <span>Wireframe</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-cpp">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/airline.png" alt="Airline Reservation System" class="img-fluid">
-                  <div class="portfolio-overlay">
-                    <a href="assets/img/portfolio/airline.png" class="glightbox portfolio-lightbox"><i class="bi bi-plus"></i></a>
-                    <a href="#" class="portfolio-details-link"><i class="bi bi-link"></i></a>
-                  </div>
-                </div>
-                <div class="portfolio-info">
-                  <h4>Airline Reservation System</h4>
-                  <p>C++ Project</p>
-                  <div class="portfolio-tags">
-                    <span>C++</span>
-                    <span>File I/O</span>
+                    <span>Django</span>
                   </div>
                 </div>
               </div>
@@ -180,19 +145,60 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
               <div class="portfolio-card">
                 <div class="portfolio-img">
-                  <img src="assets/img/portfolio/hosp.png" alt="Hospital Management System" class="img-fluid">
+                  <img src="assets/img/portfolio/Fajer.png" alt="Fajer Collection online store" class="img-fluid">
                   <div class="portfolio-overlay">
-                    <a href="assets/img/portfolio/hosp.png" class="glightbox portfolio-lightbox"><i class="bi bi-plus"></i></a>
-                    <a href="#" class="portfolio-details-link"><i class="bi bi-link"></i></a>
+                    <a href="https://github.com/SarahRedwan/Fajr-collection" class="portfolio-details-link" target="_blank" rel="noopener noreferrer" aria-label="View Fajr Collection project on GitHub"><i class="bi bi-link"></i></a>
                   </div>
                 </div>
                 <div class="portfolio-info">
-                  <h4>Hospital Management System</h4>
-                  <p>Web & C++ Hybrid</p>
+                  <h4>Fajr Collection</h4>
+                  <p>A fashion storefront for browsing the collection and adding products to cart.</p>
+                  <div class="portfolio-tags">
+                    <span>Next.js</span>
+                    <span>Supabase</span>
+                    <span>E-commerce</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+              <div class="portfolio-card">
+                <div class="portfolio-img">
+                  <img src="assets/img/portfolio/smartpharma.png" alt="SmartPharma online pharmacy website" class="img-fluid">
+                  <div class="portfolio-overlay">
+                    <a href="https://github.com/SarahRedwan/smartpharma-backend-with_php" class="portfolio-details-link" target="_blank" rel="noopener noreferrer" aria-label="View SmartPharma project on GitHub"><i class="bi bi-link"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h4>SmartPharma</h4>
+                  <p>An online pharmacy storefront for browsing health and medicine products.</p>
                   <div class="portfolio-tags">
                     <span>HTML</span>
                     <span>CSS</span>
-                    <span>C++</span>
+                    <span>JavaScript</span>
+                    <span>PHP</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+              <div class="portfolio-card">
+                <div class="portfolio-img">
+                  <img src="assets/img/portfolio/Study.png" alt="AASTU student resource-sharing platform" class="img-fluid">
+                  <div class="portfolio-overlay">
+                    <a href="https://github.com/SarahRedwan/SISTERS_Resource_Sharing" class="portfolio-details-link" target="_blank" rel="noopener noreferrer" aria-label="View SISTERS Resource Sharing project on GitHub"><i class="bi bi-link"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h4>SISTERS Resource Sharing</h4>
+                  <p>A platform for AASTU students to find, share, and verify course resources.</p>
+                  <div class="portfolio-tags">
+                    <span>Next.js</span>
+                    <span>Supabase</span>
+                    <span>TypeScript</span>
+                    <span>CSS</span>
                   </div>
                 </div>
               </div>
@@ -211,14 +217,14 @@
   <!-- ===== Footer ===== -->
   <footer id="footer" class="footer">
     <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Sara Redwan</strong> All Rights Reserved</p>
+      <div class="copyright text-center">
+        <p>© <strong class="px-1 sitename">Sara Redwan</strong></p>
       </div>
       <div class="social-links d-flex justify-content-center">
-        <a href="#"><i class="bi bi-twitter-x"></i></a>
-        <a href="#"><i class="bi bi-facebook"></i></a>
-        <a href="#"><i class="bi bi-instagram"></i></a>
-        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/SarahRedwan" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/sara-redwan-816559327" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://t.me/sarah_tech1" target="_blank" rel="noopener noreferrer" aria-label="Telegram channel" title="Telegram"><i class="bi bi-telegram"></i></a>
+        <a href="mailto:sarahred223@gmail.com" aria-label="Email Sara" title="Email"><i class="bi bi-envelope-fill"></i></a>
       </div>
     </div>
   </footer>
@@ -226,6 +232,11 @@
   <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
       class="bi bi-arrow-up-short"></i></a>
+
+  <div id="preloader" role="status" aria-label="Loading page">
+    <span class="loader-mark" aria-hidden="true">S</span>
+    <span class="loader-track" aria-hidden="true"><span></span></span>
+  </div>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
